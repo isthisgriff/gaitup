@@ -1,0 +1,27 @@
+# Zephyr/West
+zephyr/
+modules/
+bootloader/
+tools/
+.west/
+build/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build outputs
+*.hex
+*.elf
+*.bin
+*.map
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
