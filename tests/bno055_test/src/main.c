@@ -49,7 +49,7 @@ int main(void)
         // Get acceleration data
         ret = sensor_channel_get(bno055, SENSOR_CHAN_ACCEL_XYZ, accel);
         if (ret == 0) {
-            printk("Accel: X=%d.%06d Y=%d.%06d Z=%d.%06d m/s²\n",
+            printk("Accel: X=%d.%06d, Y=%d.%06d, Z=%d.%06d m/s²\n",
                    accel[0].val1, accel[0].val2,
                    accel[1].val1, accel[1].val2,
                    accel[2].val1, accel[2].val2);
@@ -60,7 +60,7 @@ int main(void)
         // Get gyroscope data
         ret = sensor_channel_get(bno055, SENSOR_CHAN_GYRO_XYZ, gyro);
         if (ret == 0) {
-            printk("Gyro: X=%d.%06d Y=%d.%06d Z=%d.%06d rad/s\n",
+            printk("Gyro: X=%d.%06d, Y=%d.%06d, Z=%d.%06d rad/s\n",
                    gyro[0].val1, gyro[0].val2,
                    gyro[1].val1, gyro[1].val2,
                    gyro[2].val1, gyro[2].val2);
